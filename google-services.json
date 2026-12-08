@@ -1,0 +1,188 @@
+{
+  "project_info": {
+    "project_number": "935823367284",
+    "firebase_url": "https://baobab-frontend-default-rtdb.firebaseio.com",
+    "project_id": "baobab-frontend",
+    "storage_bucket": "baobab-frontend.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935823367284:android:18702a2facc6775af5c521",
+        "android_client_info": {
+          "package_name": "com.bawbabtechnologies.daimobiapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "935823367284-aof0j3gpc3d2lg0kf3er8e447d1rmqcr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bawbabtechnologies.daimobiapp",
+            "certificate_hash": "61e3601085a2ee7a824bbd6642fa14642d7bc3e0"
+          }
+        },
+        {
+          "client_id": "935823367284-g0t8128vquuth17se733l0tmhiulqo4r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bawbabtechnologies.daimobiapp",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "935823367284-c22dcog5uvkrgfp63b5rdv03d2sevgr6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-b1pj3YFgIVNr6iYCDUFjeDoABD1XIEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "935823367284-c22dcog5uvkrgfp63b5rdv03d2sevgr6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935823367284:android:820bbe21af5793e8f5c521",
+        "android_client_info": {
+          "package_name": "com.bawbabtechnologies.daimobileapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "935823367284-hrb70q56ljb96sb2liip71osanqe0ao8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bawbabtechnologies.daimobileapp",
+            "certificate_hash": "c9664e9fcac9e4e945ca35b694e662444128a6d1"
+          }
+        },
+        {
+          "client_id": "935823367284-t3rh0st5cnhduitb6obums9av2h85k4t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bawbabtechnologies.daimobileapp",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "935823367284-c22dcog5uvkrgfp63b5rdv03d2sevgr6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-b1pj3YFgIVNr6iYCDUFjeDoABD1XIEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "935823367284-c22dcog5uvkrgfp63b5rdv03d2sevgr6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935823367284:android:5bd0a5ee69ac9cd7f5c521",
+        "android_client_info": {
+          "package_name": "com.bawbabtechnologies.disastermgmtmobiapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "935823367284-c22dcog5uvkrgfp63b5rdv03d2sevgr6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-b1pj3YFgIVNr6iYCDUFjeDoABD1XIEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "935823367284-c22dcog5uvkrgfp63b5rdv03d2sevgr6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935823367284:android:277fea0415cff319f5c521",
+        "android_client_info": {
+          "package_name": "com.marcos89.bimmobileapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "935823367284-c22dcog5uvkrgfp63b5rdv03d2sevgr6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-b1pj3YFgIVNr6iYCDUFjeDoABD1XIEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "935823367284-c22dcog5uvkrgfp63b5rdv03d2sevgr6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935823367284:android:a98b77d950882560f5c521",
+        "android_client_info": {
+          "package_name": "com.marcos89.geopointapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "935823367284-c22dcog5uvkrgfp63b5rdv03d2sevgr6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-b1pj3YFgIVNr6iYCDUFjeDoABD1XIEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "935823367284-c22dcog5uvkrgfp63b5rdv03d2sevgr6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
